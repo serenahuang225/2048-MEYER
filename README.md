@@ -1,6 +1,8 @@
-Cupcakes version of [2048](http://gabrielecirulli.github.io/2048/) game
+## 2048-MEYER
+
+Mr. Meyer version of the cupcakes version of [2048](http://gabrielecirulli.github.io/2048/) game
 ========================================================================
 
-Play here: http://0x0800.github.io/2048-CUPCAKES/
+Play cupcakes here: http://0x0800.github.io/2048-CUPCAKES/
 
-[![2048 CUPCAKES](http://oi62.tinypic.com/9u7rkk.jpg)](http://0x0800.github.io/2048-CUPCAKES/)
+[![image](./style/img/bg.jpg)](http://0x0800.github.io/2048-CUPCAKES/)

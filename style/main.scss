@@ -1,5 +1,4 @@
 @import "helpers";
-@import "fonts/clear-sans.css";
 
 $field-width: 500px;
 $grid-spacing: 15px;
@@ -53,7 +52,7 @@ html, body {
 
   background-color: #fff;
   color: $text-color;
-  font-family: "Clear Sans", "Helvetica Neue", Arial, sans-serif;
+  font-family: ui-monospace, Menlo, Monaco, "Cascadia Mono", "Segoe UI Mono", "Roboto Mono", "Oxygen Mono", "Ubuntu Mono", "Source Code Pro", "Fira Mono", "Droid Sans Mono", "Consolas", "Courier New", monospace;
   font-size: 18px;
 }
 
